@@ -1,0 +1,6 @@
+{
+  "name": "PVPSIT College Connection",
+  "description": "Unified institutional showcase, campus management platform, and role-based Student, Faculty, and Admin portals for Prasad V. Potluri Siddhartha Institute of Technology (PVPSIT).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
