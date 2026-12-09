@@ -1,0 +1,19 @@
+# college-collection
+
+A full-stack college project and resource collection built with TypeScript and Vite, pairing a frontend client (`src/`) with a backend server (`server/` and `server.ts`).
+
+## Project Structure
+
+```text
+college-collection/
+├── server/          # Backend modules, routes, and services
+├── src/             # Frontend application source code
+├── .env.example     # Example environment variables
+├── .gitignore       # Ignored files and directories
+├── bun.lock         # Bun lockfile
+├── index.html       # Root HTML entry point
+├── metadata.json    # Project/app metadata
+├── package.json     # Dependencies and scripts
+├── server.ts        # Backend server entry point
+├── tsconfig.json    # TypeScript configuration
+└── vite.config.ts   # Vite bundler and dev server configuration
