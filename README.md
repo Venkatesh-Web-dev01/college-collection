@@ -22,3 +22,7 @@ college-collection/
 How It Is Structured
 
 >Frontend client: Located in src/ with index.html as the root HTML entry point and vite.config.ts configuring the Vite bundler and dev server.
+
+>Backend server: Located in server/ and server.ts (backend modules, routes, services, and server entry point).
+
+
