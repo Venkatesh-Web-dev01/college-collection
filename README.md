@@ -25,4 +25,4 @@ How It Is Structured
 
 >Backend server: Located in server/ and server.ts (backend modules, routes, services, and server entry point).
 
-
+>Tooling and configuration: Uses TypeScript (tsconfig.json), Bun (bun.lock), package.json for dependencies and scripts, .env.example for example environment variables, .gitignore for ignored files/directories, and metadata.json for project/app metadata.
