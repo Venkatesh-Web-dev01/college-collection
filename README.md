@@ -17,3 +17,7 @@ college-collection/
 ├── server.ts        # Backend server entry point
 ├── tsconfig.json    # TypeScript configuration
 └── vite.config.ts   # Vite bundler and dev server configuration
+
+
+How It Is Structured
+
