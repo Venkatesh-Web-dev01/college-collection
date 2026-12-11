@@ -28,3 +28,5 @@ How It Is Structured
 >Tooling and configuration: Uses TypeScript (tsconfig.json), Bun (bun.lock), package.json for dependencies and scripts, .env.example for example environment variables, .gitignore for ignored files/directories, and metadata.json for project/app metadata.
 
 1.Clone the repository and inspect project metadata:Requires Git and Bun installed locally.Clone the main branch of college-collection and check package.json, metadata.json, and tsconfig.json to see available scripts, project metadata, and TypeScript compiler settings.
+
+2.Configure environment variables and install dependencies:Copy .env.example to a local .env file and populate any required environment variables. Run bun install using bun.lock and package.json to install frontend and server packages.
