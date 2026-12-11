@@ -37,3 +37,4 @@ How It Is Structured
 
 5.Verify TypeScript types and run the app:Check type safety across both client and server code against tsconfig.json, and start the dev/server processes defined in package.json to test frontend-to-backend integration.
 
+6.Commit and push changes to main:Keep untracked build artifacts and local secrets out via .gitignore, update README.md when adding new features or structure, and commit changes to the main branch on Venkatesh-Web-dev01.
