@@ -35,3 +35,5 @@ How It Is Structured
 
 4.Build backend routes and services in server/:Add or update API endpoints, backend modules, and services inside server/, wired into the backend entry point at server.ts.
 
+5.Verify TypeScript types and run the app:Check type safety across both client and server code against tsconfig.json, and start the dev/server processes defined in package.json to test frontend-to-backend integration.
+
