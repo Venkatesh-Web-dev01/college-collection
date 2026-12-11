@@ -33,3 +33,5 @@ How It Is Structured
 
 3.Develop frontend features in src/:Build and update user-facing views and college collection features inside src/, using index.html as the root entry point and adjusting bundler or dev-server behavior in vite.config.ts.
 
+4.Build backend routes and services in server/:Add or update API endpoints, backend modules, and services inside server/, wired into the backend entry point at server.ts.
+
