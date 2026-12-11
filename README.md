@@ -30,3 +30,6 @@ How It Is Structured
 1.Clone the repository and inspect project metadata:Requires Git and Bun installed locally.Clone the main branch of college-collection and check package.json, metadata.json, and tsconfig.json to see available scripts, project metadata, and TypeScript compiler settings.
 
 2.Configure environment variables and install dependencies:Copy .env.example to a local .env file and populate any required environment variables. Run bun install using bun.lock and package.json to install frontend and server packages.
+
+3.Develop frontend features in src/:Build and update user-facing views and college collection features inside src/, using index.html as the root entry point and adjusting bundler or dev-server behavior in vite.config.ts.
+
