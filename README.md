@@ -45,3 +45,9 @@ Layer Responsibilities (server.ts, server/, src/)
 1. Backend Entry Point (server.ts)
 Boots the Bun HTTP server after validating environment variables via server/config/env.ts.
 
+2. Backend AI Modules (server/)
+config/env.ts: Centralizes runtime environment access (Bun.env), validates required API keys/model names at startup, and exposes typed config objects so missing secrets fail fast on boot rather than mid-request.
+
+>routes/ai.ts: Defines endpoints such as POST /api/ai/ask (standard JSON response) and POST /api/ai/stream (Server-Sent Events or chunked text stream).
+
+>schemas/aiSchemas.ts: Validates incoming payloads (prompt text, selected course/collection scope, chat history length) and normalizes output types before inference runs.
