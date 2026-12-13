@@ -51,3 +51,6 @@ config/env.ts: Centralizes runtime environment access (Bun.env), validates requi
 >routes/ai.ts: Defines endpoints such as POST /api/ai/ask (standard JSON response) and POST /api/ai/stream (Server-Sent Events or chunked text stream).
 
 >schemas/aiSchemas.ts: Validates incoming payloads (prompt text, selected course/collection scope, chat history length) and normalizes output types before inference runs.
+
+3. Frontend Client (src/)
+types/ai.ts: Shared frontend TypeScript interfaces for prompts, citations/collection references, stream states (idle, streaming, done, error), and error payloads.
