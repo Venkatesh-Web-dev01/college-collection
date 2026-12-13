@@ -57,3 +57,6 @@ types/ai.ts: Shared frontend TypeScript interfaces for prompts, citations/collec
 
 
 Request & Streaming Flow
+Prompt & Scope Selection (src/components/ai/): The user enters a question and optionally selects a subject or collection filter, dispatching a request through src/hooks/useAiStream.ts and src/services/aiClient.ts.
+
+Ingress & Validation (server.ts → server/routes/ai.ts → server/schemas/aiSchemas.ts): The request passes rate limiting, validates input structure and length, and reaches aiController.ts.
