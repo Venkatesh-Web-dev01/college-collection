@@ -54,3 +54,6 @@ config/env.ts: Centralizes runtime environment access (Bun.env), validates requi
 
 3. Frontend Client (src/)
 types/ai.ts: Shared frontend TypeScript interfaces for prompts, citations/collection references, stream states (idle, streaming, done, error), and error payloads.
+
+
+Request & Streaming Flow
