@@ -41,3 +41,7 @@ How It Is Structured
 
 
 Layer Responsibilities (server.ts, server/, src/)
+
+1. Backend Entry Point (server.ts)
+Boots the Bun HTTP server after validating environment variables via server/config/env.ts.
+
