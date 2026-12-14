@@ -35,8 +35,6 @@ How It Is Structured
 
 4.Build backend routes and services in server/:Add or update API endpoints, backend modules, and services inside server/, wired into the backend entry point at server.ts.
 
-
-
 Layer Responsibilities (server.ts, server/, src/)
 
 1. Backend Entry Point (server.ts)
