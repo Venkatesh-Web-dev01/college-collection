@@ -34,8 +34,6 @@ How It Is Structured
 3.Develop frontend features in src/:Build and update user-facing views and college collection features inside src/, using index.html as the root entry point and adjusting bundler or dev-server behavior in vite.config.ts.
 
 
-Layer Responsibilities (server.ts, server/, src/)
-
 1. Backend Entry Point (server.ts)
 Boots the Bun HTTP server after validating environment variables via server/config/env.ts.
 
