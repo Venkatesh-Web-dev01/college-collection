@@ -38,8 +38,7 @@ How It Is Structured
 Boots the Bun HTTP server after validating environment variables via server/config/env.ts.
 
 2. Backend AI Modules (server/)
-config/env.ts: Centralizes runtime environment access (Bun.env), validates required API keys/model names at startup, and exposes typed config objects so missing secrets fail fast on boot rather than mid-request.
-
+>config/env.ts: Centralizes runtime environment access (Bun.env), validates required API keys/model names at startup, and exposes typed config objects so missing secrets fail fast on boot rather than mid-request.
 
 >schemas/aiSchemas.ts: Validates incoming payloads (prompt text, selected course/collection scope, chat history length) and normalizes output types before inference runs.
 
