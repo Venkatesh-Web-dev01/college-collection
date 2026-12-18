@@ -57,3 +57,5 @@ The README.md edit itself does not list any CSS files, libraries (like Tailwind)
 Install packages: bun install
 
 Dev server (Vite + CSS HMR): bun run dev (or bunx vite)
+
+Production build (bundles CSS/assets): bun run build
