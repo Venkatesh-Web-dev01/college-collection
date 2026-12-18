@@ -55,3 +55,5 @@ CSS & Styling Commands in This Project
 The README.md edit itself does not list any CSS files, libraries (like Tailwind), or CSS commands—so exact styling commands aren't verifiable from the open tab alone. Depending on how your src/ and package.json are set up, typical commands you'll see in a Vite + Bun project include:
 
 Install packages: bun install
+
+Dev server (Vite + CSS HMR): bun run dev (or bunx vite)
