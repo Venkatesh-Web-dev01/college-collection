@@ -50,3 +50,6 @@ Request & Streaming Flow
 Prompt & Scope Selection (src/components/ai/): The user enters a question and optionally selects a subject or collection filter, dispatching a request through src/hooks/useAiStream.ts and src/services/aiClient.ts.
 
 Ingress & Validation (server.ts → server/routes/ai.ts → server/schemas/aiSchemas.ts): The request passes rate limiting, validates input structure and length, and reaches aiController.ts.
+
+CSS & Styling Commands in This Project
+The README.md edit itself does not list any CSS files, libraries (like Tailwind), or CSS commands—so exact styling commands aren't verifiable from the open tab alone. Depending on how your src/ and
