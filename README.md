@@ -59,3 +59,7 @@ Install packages: bun install
 Dev server (Vite + CSS HMR): bun run dev (or bunx vite)
 
 Production build (bundles CSS/assets): bun run build
+
+If Tailwind CSS v4 is in package.json: @import "tailwindcss"; in your entry CSS and @tailwindcss/vite in vite.config.ts (no separate CLI build command needed).
+
+If Tailwind CSS v3 / PostCSS is used: bunx tailwindcss -i ./src/index.css -o ./dist/output.css --watch
